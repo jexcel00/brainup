@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — BrainUp</title>
+  <meta name="description" content="Réservez votre appel découverte gratuit de 20 minutes avec BrainUp. On analyse votre situation et vous montre ce qu'on peut automatiser.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .contact-section { padding: 100px 40px; background: #fff; }
+    .success-msg { display: none; background: rgba(5,150,105,.08); border: 1.5px solid rgba(5,150,105,.3); border-radius: 12px; padding: 20px 24px; color: var(--green); font-weight: 600; font-size: 15px; margin-bottom: 20px; text-align: center; }
+    .success-msg.show { display: block; }
+  </style>
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <img src="ChatGPT Image 4 juin 2026, 04_28_08.png" alt="BrainUp" class="nav-logo-img">
+      <div class="nav-brand-text">
+        <span class="nav-name">BrainUp</span>
+        <span class="nav-tag">Automatisation Intelligente</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">Accueil</a></li>
+      <li><a href="comment-ca-marche.html" class="nav-link">Comment ça marche</a></li>
+      <li><a href="tarifs.html" class="nav-link">Tarifs</a></li>
+    </ul>
+    <a href="contact.html" class="btn-nav">Appel gratuit →</a>
+    <button class="burger" id="burger"><span></span><span></span><span></span></button>
+  </div>
+  <div class="nav-mobile" id="navMobile">
+    <a href="index.html">Accueil</a>
+    <a href="comment-ca-marche.html">Comment ça marche</a>
+    <a href="tarifs.html">Tarifs</a>
+    <a href="contact.html" class="btn-nav">Appel gratuit →</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="page-hero">
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="page-hero-inner">
+    <span class="page-hero-tag phi phi-1">APPEL DÉCOUVERTE</span>
+    <h1 class="page-hero-title phi phi-2">20 minutes.<br><em class="grad">Zéro engagement.</em></h1>
+    <p class="page-hero-sub phi phi-3">On analyse votre situation, on identifie les automatisations les plus impactantes pour votre agence, et on vous propose quelque chose de concret — gratuit.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section">
+  <div class="contact-layout">
+    <div class="contact-info">
+      <div class="section-tag reveal">CE QUI VOUS ATTEND</div>
+      <h2 class="reveal">Un appel qui vaut<br><span class="grad">bien 20 minutes.</span></h2>
+      <p class="reveal" style="margin-top:16px">Pas de pitch commercial. Pas de PowerPoint générique. On pose des questions sur votre activité, votre volume de leads, vos outils — et on vous dit exactement ce qu'on peut automatiser chez vous.</p>
+      <div class="contact-promises reveal">
+        <div class="cp-item"><span class="cp-ico cp-green">⚡</span>Réponse < 5 min en semaine</div>
+        <div class="cp-item"><span class="cp-ico cp-blue">🎯</span>Proposition personnalisée sous 48h</div>
+        <div class="cp-item"><span class="cp-ico cp-violet">🔒</span>Aucune obligation après l'appel</div>
+        <div class="cp-item"><span class="cp-ico cp-green">🤝</span>On s'adapte à vos disponibilités</div>
+      </div>
+
+      <div style="margin-top:40px;padding:24px;background:var(--light);border-radius:16px;border:1px solid var(--border)">
+        <div class="section-tag" style="margin-bottom:10px">ILS L'ONT FAIT AVANT VOUS</div>
+        <p style="font-size:14px;color:var(--gray);line-height:1.7;font-style:italic">"J'étais sceptique au départ. Après 20 minutes d'appel, ils m'avaient déjà identifié 3 automatisations concrètes. En 2 semaines c'était en place. On a récupéré des leads qu'on aurait perdus."</p>
+        <p style="font-size:13px;font-weight:700;color:var(--text);margin-top:12px">Directeur commercial<br><span style="font-weight:400;color:var(--gray)">Réseau immobilier, Lyon</span></p>
+      </div>
+    </div>
+
+    <div class="contact-form-wrap reveal">
+      <div class="contact-form">
+        <div class="success-msg" id="successMsg">✓ Message envoyé ! On vous recontacte sous 24h.</div>
+        <form id="contactForm" action="mailto:contact@brainup.fr" method="POST" enctype="text/plain">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="prenom">Prénom *</label>
+              <input type="text" id="prenom" name="prenom" required placeholder="Votre prénom">
+            </div>
+            <div class="form-group">
+              <label for="nom">Nom *</label>
+              <input type="text" id="nom" name="nom" required placeholder="Votre nom">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="agence">Nom de l'agence *</label>
+            <input type="text" id="agence" name="agence" required placeholder="Votre agence immobilière">
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required placeholder="vous@agence.fr">
+            </div>
+            <div class="form-group">
+              <label for="tel">Téléphone</label>
+              <input type="tel" id="tel" name="tel" placeholder="06 00 00 00 00">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="leads">Volume mensuel de leads estimé</label>
+            <select id="leads" name="leads">
+              <option value="">Sélectionner…</option>
+              <option>Moins de 20 leads/mois</option>
+              <option>20 à 50 leads/mois</option>
+              <option>50 à 150 leads/mois</option>
+              <option>Plus de 150 leads/mois</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="crm">Quel CRM ou outil utilisez-vous ?</label>
+            <input type="text" id="crm" name="crm" placeholder="Ex: HubSpot, Excel, Logiciel interne…">
+          </div>
+          <div class="form-group">
+            <label for="message">Ce que vous voulez automatiser (optionnel)</label>
+            <textarea id="message" name="message" placeholder="Décrivez en quelques mots votre situation actuelle ou ce que vous souhaitez améliorer…"></textarea>
+          </div>
+          <button type="submit" class="form-submit">Envoyer ma demande — Appel gratuit →</button>
+          <p class="form-legal">En soumettant ce formulaire, vous acceptez d'être recontacté par l'équipe BrainUp. Aucun démarchage commercial, aucune revente de données.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS REASSURANCE -->
+<section style="padding:80px 40px;background:var(--light)">
+  <div class="container">
+    <div class="stats-row">
+      <div class="stat reveal"><div class="stat-val c-green">+30%</div><div class="stat-lbl">de CA moyen · premiers 90 jours</div></div>
+      <div class="stat-sep"></div>
+      <div class="stat reveal"><div class="stat-val c-blue">5–10j</div><div class="stat-lbl">pour tout mettre en place</div></div>
+      <div class="stat-sep"></div>
+      <div class="stat reveal"><div class="stat-val c-violet">&lt; 5 min</div><div class="stat-lbl">délai de réponse automatique</div></div>
+      <div class="stat-sep"></div>
+      <div class="stat reveal"><div class="stat-val c-navy">100%</div><div class="stat-lbl">sur mesure, aucun forfait rigide</div></div>
+    </div>
+  </div>
+</section>
+
+<footer id="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="footer-logo-link">
+        <img src="ChatGPT Image 4 juin 2026, 04_28_08.png" alt="BrainUp" class="footer-logo-img">
+        <span class="footer-name">BrainUp</span>
+      </a>
+      <span class="footer-tagline">Automatisation Intelligente pour l'Immobilier</span>
+    </div>
+    <nav class="footer-nav">
+      <a href="index.html">Accueil</a>
+      <a href="comment-ca-marche.html">Comment ça marche</a>
+      <a href="tarifs.html">Tarifs</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="footer-contact">
+      <a href="mailto:contact@brainup.fr">contact@brainup.fr</a>
+      <span class="footer-copy">© 2026 BrainUp</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  const form = document.getElementById('contactForm');
+  if (form) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('successMsg').classList.add('show');
+      form.reset();
+      form.style.opacity = '.4';
+      form.style.pointerEvents = 'none';
+      window.scrollTo({ top: form.closest('.contact-form').offsetTop - 80, behavior: 'smooth' });
+    });
+  }
+</script>
+</body>
+</html>

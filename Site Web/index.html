@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BrainUp — Automatisation Intelligente pour l'Immobilier</title>
+  <meta name="description" content="BrainUp automatise votre pipeline immobilier : réponse < 5 min, relances auto, qualification des leads. Sur mesure pour votre agence.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <img src="ChatGPT Image 4 juin 2026, 04_28_08.png" alt="BrainUp" class="nav-logo-img">
+      <div class="nav-brand-text">
+        <span class="nav-name">BrainUp</span>
+        <span class="nav-tag">Automatisation Intelligente</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link is-active">Accueil</a></li>
+      <li><a href="comment-ca-marche.html" class="nav-link">Comment ça marche</a></li>
+      <li><a href="tarifs.html" class="nav-link">Tarifs</a></li>
+    </ul>
+    <a href="contact.html" class="btn-nav">Appel gratuit →</a>
+    <button class="burger" id="burger"><span></span><span></span><span></span></button>
+  </div>
+  <div class="nav-mobile" id="navMobile">
+    <a href="index.html">Accueil</a>
+    <a href="comment-ca-marche.html">Comment ça marche</a>
+    <a href="tarifs.html">Tarifs</a>
+    <a href="contact.html" class="btn-nav">Appel gratuit →</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
+  <div class="hero-layout">
+    <div class="hero-left">
+      <span class="hero-badge hi hi-1"><span class="live-dot"></span>Pipeline actif · &lt;5 min de réponse · 24h/24</span>
+      <h1 class="hero-title hi hi-2">Votre agence.<br><em class="grad">Automatisée.</em></h1>
+      <p class="hero-sub hi hi-3">Votre CRM, vos outils, vos habitudes.<br>BrainUp s'intègre à ce que vous avez déjà et transforme chaque lead en opportunité réelle.</p>
+      <div class="hero-ctas hi hi-4">
+        <a href="#pipeline" class="btn-primary">Voir comment ça marche ↓</a>
+        <a href="contact.html" class="btn-ghost">Appel découverte — 20 min gratuit</a>
+      </div>
+    </div>
+    <div class="hero-right hi hi-5">
+      <div class="live-card">
+        <div class="live-card-head">
+          <span class="pc-dot"></span>
+          <span>Pipeline actif</span>
+          <span class="live-pill">EN DIRECT</span>
+        </div>
+        <div class="live-feed" id="heroFeed"></div>
+        <div class="live-card-foot">
+          <div class="lc-stat"><span class="lc-num green" id="leadsCount">0</span><span>leads traités</span></div>
+          <div class="lc-stat"><span class="lc-num blue" id="convRate">0%</span><span>taux de réponse</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section id="stats">
+  <div class="container">
+    <div class="stats-row">
+      <div class="stat reveal"><div class="stat-val c-green" data-prefix="+" data-target="30" data-suffix="%">+0%</div><div class="stat-lbl">de CA en moyenne</div></div>
+      <div class="stat-sep"></div>
+      <div class="stat reveal"><div class="stat-val c-blue" data-target="10" data-suffix="×">0×</div><div class="stat-lbl">plus de conversions</div></div>
+      <div class="stat-sep"></div>
+      <div class="stat reveal"><div class="stat-val c-violet">&lt; 5 min</div><div class="stat-lbl">délai de réponse</div></div>
+      <div class="stat-sep"></div>
+      <div class="stat reveal"><div class="stat-val c-navy">100%</div><div class="stat-lbl">sur mesure pour vous</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLÈME -->
+<section id="probleme">
+  <div class="container">
+    <div class="section-tag reveal">LE PROBLÈME</div>
+    <h2 class="section-title reveal">Chaque minute sans répondre,<br>c'est une vente perdue.</h2>
+    <p class="section-desc reveal">Les agences perdent des leads qualifiés chaque jour. Pas par manque d'efforts — par manque de système.</p>
+    <div class="pain-grid">
+      <div class="pain-card reveal" style="--ac:var(--blue)"><div class="pain-ico blue-bg">⏱</div><h3>Réponse trop tardive</h3><p>Un prospect qui attend plus d'une heure a déjà appelé vos concurrents. La course est perdue avant d'avoir commencé.</p></div>
+      <div class="pain-card reveal" style="--ac:var(--violet)"><div class="pain-ico violet-bg">🗂</div><h3>Prospects oubliés</h3><p>Votre CRM déborde. Des contacts chauds deviennent froids et disparaissent dans la masse de vos notes.</p></div>
+      <div class="pain-card reveal" style="--ac:var(--green)"><div class="pain-ico green-bg">🔄</div><h3>Relances épuisantes</h3><p>Rappeler, réécrire, recontacter à la main. Du temps de vente gaspillé sur des tâches que la machine peut faire.</p></div>
+      <div class="pain-card reveal" style="--ac:var(--rose)"><div class="pain-ico rose-bg">🎯</div><h3>Temps gaspillé sur des froids</h3><p>Vos meilleurs agents passent autant de temps sur les faux positifs que sur les vrais acheteurs prêts à signer.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- AUTOMATIONS BENTO -->
+<section id="automations">
+  <div class="container">
+    <div class="section-tag reveal">NOS AUTOMATISATIONS</div>
+    <h2 class="section-title reveal">Un système complet.<br><span class="grad">Adapté à votre réalité.</span></h2>
+    <p class="section-desc reveal">Chaque automatisation est conçue pour les agences immobilières et ajustée à votre fonctionnement.</p>
+    <div class="bento">
+      <div class="bento-card b-wide reveal">
+        <div class="b-accent" style="background:var(--blue)"></div>
+        <div class="b-body">
+          <span class="b-ico">🔍</span>
+          <h3>Capture multi-source</h3>
+          <p>Formulaires, publicités Meta/Google, portails SeLoger, Leboncoin, réseaux sociaux — chaque lead est capturé en temps réel, quelle que soit la source.</p>
+          <span class="b-chip" style="--cc:var(--blue)">Zéro lead oublié · Toutes sources centralisées</span>
+        </div>
+      </div>
+      <div class="bento-card reveal">
+        <div class="b-accent" style="background:var(--green)"></div>
+        <div class="b-body">
+          <span class="b-ico">⚡</span>
+          <h3>Réponse &lt; 5 min</h3>
+          <p>Message personnalisé envoyé automatiquement, 24h/24, 7j/7.</p>
+          <span class="b-chip" style="--cc:var(--green)">10× plus de conversions</span>
+        </div>
+      </div>
+      <div class="bento-card reveal">
+        <div class="b-accent" style="background:var(--violet)"></div>
+        <div class="b-body">
+          <span class="b-ico">🔄</span>
+          <h3>Relances automatiques</h3>
+          <p>Le système relance au bon moment, sur le bon canal — email, SMS, WhatsApp.</p>
+          <span class="b-chip" style="--cc:var(--violet)">Aucun prospect oublié</span>
+        </div>
+      </div>
+      <div class="bento-card reveal">
+        <div class="b-accent" style="background:var(--blue)"></div>
+        <div class="b-body">
+          <span class="b-ico">🎯</span>
+          <h3>Qualification auto</h3>
+          <p>Chaque lead scoré selon son intérêt réel. Les tièdes sont nurturés, les chauds alertent votre équipe.</p>
+          <span class="b-chip" style="--cc:var(--blue)">Votre temps sur les vrais acheteurs</span>
+        </div>
+      </div>
+      <div class="bento-card b-wide reveal">
+        <div class="b-accent" style="background:var(--green)"></div>
+        <div class="b-body">
+          <span class="b-ico">🔔</span>
+          <h3>Alerte intelligente + Reporting</h3>
+          <p>Votre équipe alertée uniquement quand c'est le bon moment. Tableaux de bord, métriques, suivi en temps réel. Vous intervenez en position de force.</p>
+          <span class="b-chip" style="--cc:var(--green)">Conversion maximisée · Vision globale de votre activité</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PIPELINE -->
+<section id="pipeline">
+  <div class="container">
+    <div class="section-tag reveal">COMMENT ÇA FONCTIONNE</div>
+    <h2 class="section-title reveal">5 étapes. Entièrement automatisées.<br><span class="grad">Sur mesure pour vous.</span></h2>
+    <p class="section-desc reveal">Dès qu'un lead entre, le pipeline prend le relais. Vous n'intervenez qu'au moment décisif.</p>
+    <div class="timeline">
+      <div class="tl-line"></div>
+      <div class="tl-row"><div class="tl-card tl-left reveal-left"><span class="tl-num">01</span><h3>Lead détecté</h3><p>Toute source capturée automatiquement en temps réel.</p><div class="tl-gain"><span class="ck" style="color:var(--blue)">✓</span>Aucun lead ne passe entre les mailles</div></div><div class="tl-dot reveal" style="background:var(--blue)">LEAD<br>DÉTECTÉ</div><div class="tl-empty"></div></div>
+      <div class="tl-row"><div class="tl-empty"></div><div class="tl-dot reveal" style="background:var(--green)">RÉPONSE<br>&lt;5 MIN</div><div class="tl-card tl-right reveal-right"><span class="tl-num">02</span><h3>Réponse en &lt; 5 minutes</h3><p>Message personnalisé, 24h/24, 7j/7. Même à 2h du matin.</p><div class="tl-gain"><span class="ck" style="color:var(--green)">✓</span>10× plus de chances de convertir</div></div></div>
+      <div class="tl-row"><div class="tl-card tl-left reveal-left"><span class="tl-num">03</span><h3>Relances automatiques</h3><p>Le système relance au bon moment, sur le bon canal. Toujours.</p><div class="tl-gain"><span class="ck" style="color:var(--violet)">✓</span>Zéro prospect oublié</div></div><div class="tl-dot reveal" style="background:var(--violet)">RELANCE<br>AUTO</div><div class="tl-empty"></div></div>
+      <div class="tl-row"><div class="tl-empty"></div><div class="tl-dot reveal" style="background:var(--blue)">QUALIFI-<br>CATION</div><div class="tl-card tl-right reveal-right"><span class="tl-num">04</span><h3>Qualification automatique</h3><p>Chaque lead scoré selon son niveau d'intérêt réel.</p><div class="tl-gain"><span class="ck" style="color:var(--blue)">✓</span>Votre temps sur les prospects chauds</div></div></div>
+      <div class="tl-row"><div class="tl-card tl-left reveal-left"><span class="tl-num">05</span><h3>Alerte — prospect prêt</h3><p>Votre équipe alertée uniquement quand c'est le bon moment.</p><div class="tl-gain"><span class="ck" style="color:var(--green)">✓</span>Vous intervenez en position de force</div></div><div class="tl-dot reveal" style="background:var(--green)">ALERTE<br>ÉQUIPE</div><div class="tl-empty"></div></div>
+    </div>
+    <div class="tl-cta reveal"><a href="contact.html" class="btn-primary">Construire mon pipeline →</a></div>
+  </div>
+</section>
+
+<!-- PERSONNALISATION -->
+<section id="personnalisation">
+  <div class="container perso-layout">
+    <div class="perso-left">
+      <div class="section-tag reveal">ZÉRO FRICTION</div>
+      <h2 class="section-title reveal">On s'adapte à<br>ce que vous avez déjà.</h2>
+      <p class="section-desc reveal">Pas besoin de changer vos outils, votre CRM ou vos habitudes. BrainUp se greffe sur votre infrastructure existante et l'amplifie.</p>
+      <blockquote class="perso-quote reveal">Chaque agence est différente.<br><strong>Votre système d'automatisation aussi.</strong></blockquote>
+      <a href="contact.html" class="btn-primary reveal">Voir comment on s'intègre →</a>
+    </div>
+    <div class="perso-right">
+      <div class="compat-card reveal"><span class="cc-ico">🗃️</span><div><strong>CRM existant</strong><p>Votre base de données reste la même. On s'y connecte.</p></div></div>
+      <div class="compat-card reveal"><span class="cc-ico">📧</span><div><strong>Gmail / Outlook</strong><p>On envoie depuis votre adresse. Vos clients vous reconnaissent.</p></div></div>
+      <div class="compat-card reveal"><span class="cc-ico">💬</span><div><strong>WhatsApp / SMS</strong><p>Les canaux préférés de vos prospects, automatisés.</p></div></div>
+      <div class="compat-card reveal"><span class="cc-ico">📋</span><div><strong>Formulaires & Portails</strong><p>Toutes vos sources de leads captées instantanément.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PREUVES -->
+<section id="preuves">
+  <div class="container preuves-inner">
+    <div class="section-tag-light reveal">RÉSULTATS</div>
+    <div class="big-stat reveal" data-prefix="+" data-target="30" data-suffix="%">+0%</div>
+    <p class="big-stat-lbl reveal">de chiffre d'affaires en moyenne,<br>sans changer leurs outils, sans recruter.</p>
+    <div class="testimonial reveal">
+      <p class="quote-text">"Avant BrainUp, on perdait des leads tous les jours faute de réponse rapide. Aujourd'hui notre pipeline tourne tout seul. On a signé 4 mandats de plus ce mois-ci sans effort supplémentaire."</p>
+      <div class="quote-author"><strong>Directeur d'agence</strong><span>Agence immobilière, Paris</span></div>
+    </div>
+    <div class="fomo-badge reveal"><span class="fomo-dot"></span>Les places ce mois-ci sont <strong>limitées.</strong></div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section id="cta-final">
+  <div class="container">
+    <div class="cta-card reveal">
+      <p class="cta-tag">PRÊT À PASSER À L'ACTION ?</p>
+      <h2 class="cta-title">Vos leads méritent mieux<br><span class="grad">qu'un tableur et de la chance.</span></h2>
+      <p class="cta-body">20 minutes. Zéro engagement. On vous montre exactement ce qu'on peut automatiser chez vous — sur la base de vos outils actuels.</p>
+      <a href="contact.html" class="btn-cta">Réserver mon appel découverte — Gratuit</a>
+      <p class="cta-fomo">⚡ <span class="rose">Places limitées</span> ce mois-ci — Ne remettez pas à demain.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="footer-logo-link">
+        <img src="ChatGPT Image 4 juin 2026, 04_28_08.png" alt="BrainUp" class="footer-logo-img">
+        <span class="footer-name">BrainUp</span>
+      </a>
+      <span class="footer-tagline">Automatisation Intelligente pour l'Immobilier</span>
+    </div>
+    <nav class="footer-nav">
+      <a href="index.html">Accueil</a>
+      <a href="comment-ca-marche.html">Comment ça marche</a>
+      <a href="tarifs.html">Tarifs</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="footer-contact">
+      <a href="mailto:contact@brainup.fr">contact@brainup.fr</a>
+      <span class="footer-copy">© 2026 BrainUp</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
